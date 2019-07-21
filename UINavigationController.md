@@ -1,5 +1,3 @@
-# UINavigationController
-
 ### hidesBottomBarWhenPushed
 
 ```Objective-C
