@@ -1,5 +1,4 @@
 # UIKit-Tip 
-## Language Guide
 - [UIImage](https://github.com/iOS-PPG/UIKit-Tip/wiki/UIImage)
 - [UIImageView](https://github.com/iOS-PPG/UIKit-Tip/wiki/UIImageView)
 - [UILabel](https://github.com/iOS-PPG/UIKit-Tip/wiki/UILabel)
