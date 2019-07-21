@@ -1,6 +1,3 @@
-# UILabel
-
-
 ### [字体大全](http://www.2cto.com/kf/201306/217730.html)
 
 ### 导入第三方字体
