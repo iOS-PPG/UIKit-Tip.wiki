@@ -1,5 +1,3 @@
-# UIImage
-
 ### 图片处理获取图片的一部分
 ```objective-c
 UIImage *image = [UIImage imageNamed:filename];
